@@ -68,6 +68,9 @@ m68kops.c: m68kmake$(EXE) 	m68k_in.c
 
 ```
 
+Convert m68k_in.c format to Unix
+$ dos2unix m68k_in.c
+
 Run make command
 
 ```bash
