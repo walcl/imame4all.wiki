@@ -10,7 +10,7 @@ edit `sysroot/usr/include/stdlib.h`.
 
 \<memory.h\> -> \<memorys.h\>
 
-[issue link](https://github.com/kexplo/imame4all/issues/261)
+[issue link](https://github.com/walcl/imame4all/issues/261)
 
 ## cp: prec-build/file2str: No such file or directory
 
@@ -22,7 +22,7 @@ cp file2str ../../prec-build/
 cp file2str ../../obj/droid-ios/mame64/build/
 ```
 
-[issue link](https://github.com/kexplo/imame4all/issues/242)
+[issue link](https://github.com/walcl/imame4all/issues/242)
 
 ## build m68kmake
 
@@ -69,7 +69,9 @@ m68kops.c: m68kmake$(EXE) 	m68k_in.c
 ```
 
 Convert m68k_in.c format to Unix
+```
 $ dos2unix m68k_in.c
+```
 
 Run make command
 
@@ -77,6 +79,8 @@ Run make command
 $ cd src/emu/cpu/m68000
 $ make
 ```
+
+[issue link](https://www.supermodel3.com/Forum/viewtopic.php?f=5&t=1118)
 
 ## build tmsmake
 
